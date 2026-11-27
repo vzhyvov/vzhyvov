@@ -27,10 +27,10 @@ Works with Claude, ChatGPT and Cursor — [setup](https://effectsize.io/mcp/).
 
 ## Recently added on effectsize
 
-- [Why an Ensemble Needs Negative Weights: From Portfolio Theory to Credit Scoring](https://effectsize.io/cases/why-an-ensemble-needs-negative-weights-from-portfolio-theory/) — Alfa-Bank
-- [HEGM: Predicting the Distribution of Watch Time in Short-Video Recommendations](https://effectsize.io/cases/hegm-predicting-the-distribution-of-watch-time-in-short/) — VK
-- [How Pinterest Improved Analytics Agent Compliance with Loop Engineering](https://effectsize.io/cases/how-pinterest-improved-analytics-agent-compliance-with-loop/) — Pinterest
-- [A dashboard in 8–10 days instead of 20: how Avito's BI team works with agents](https://effectsize.io/cases/a-dashboard-in-8-10-days-instead-of-20-how-avito-s-bi-team/) — Avito
-- [Shopify’s generative discovery model](https://effectsize.io/cases/shopify-s-generative-discovery-model/) — Shopify
+- [Answers you can question: building a verifiable AI analytics agent](https://effectsize.io/cases/answers-you-can-question-building-a-verifiable-ai-analytics/) — Manychat
+- [From Query to Discovery: An AI Agent for Search](https://effectsize.io/cases/from-query-to-discovery-an-ai-agent-for-search/) — GetYourGuide
+- [Real-time vs Batch Features for Fraud Detection at Vinted](https://effectsize.io/cases/real-time-vs-batch-features-for-fraud-detection-at-vinted/) — Vinted
+- [Practical Lessons in Measuring Network Effects](https://effectsize.io/cases/practical-lessons-in-measuring-network-effects/) — Meta
+- [Mitigating Censoring Bias with Asymmetric IPW](https://effectsize.io/cases/mitigating-censoring-bias-with-asymmetric-ipw/) — Bolt
 
 [More cases →](https://effectsize.io)
