@@ -27,10 +27,10 @@ Works with Claude, ChatGPT and Cursor — [setup](https://effectsize.io/mcp/).
 
 ## Recently added on effectsize
 
+- [REAL: A Rubric- and Evidence-driven Agentic Labeling Framework for Search Relevance](https://effectsize.io/cases/real-a-rubric-and-evidence-driven-agentic-labeling-framework/) — Kuaishou
+- [Zooming In: How to Turn High Level Forecasts into Fine Grained Forecasts](https://effectsize.io/cases/zooming-in-how-to-turn-high-level-forecasts-into-fine/) — dunnhumby
 - [Answers you can question: building a verifiable AI analytics agent](https://effectsize.io/cases/answers-you-can-question-building-a-verifiable-ai-analytics/) — Manychat
 - [From Query to Discovery: An AI Agent for Search](https://effectsize.io/cases/from-query-to-discovery-an-ai-agent-for-search/) — GetYourGuide
 - [Real-time vs Batch Features for Fraud Detection at Vinted](https://effectsize.io/cases/real-time-vs-batch-features-for-fraud-detection-at-vinted/) — Vinted
-- [Practical Lessons in Measuring Network Effects](https://effectsize.io/cases/practical-lessons-in-measuring-network-effects/) — Meta
-- [Mitigating Censoring Bias with Asymmetric IPW](https://effectsize.io/cases/mitigating-censoring-bias-with-asymmetric-ipw/) — Bolt
 
 [More cases →](https://effectsize.io)
