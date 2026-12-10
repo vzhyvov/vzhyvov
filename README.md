@@ -22,8 +22,8 @@ Works with Claude, ChatGPT and Cursor — [setup](https://effectsize.io/mcp/).
 
 ## Open lists
 
-- 📚 **[data-science-case-studies](https://github.com/vzhyvov/data-science-case-studies)** — data science, ML and A/B testing case studies by topic and by company, with links to the originals. CSV / JSON included.
-- 📰 **[data-ml-engineering-blogs](https://github.com/vzhyvov/data-ml-engineering-blogs)** — engineering blogs on data, ML and analytics by industry, plus labs and researchers. OPML for your RSS reader.
+- 📚 **[awesome-data-science-case-studies](https://github.com/vzhyvov/awesome-data-science-case-studies)** — data science, ML and A/B testing case studies by topic and by company, with links to the originals. CSV / JSON included.
+- 📰 **[awesome-data-ml-engineering-blogs](https://github.com/vzhyvov/awesome-data-ml-engineering-blogs)** — engineering blogs on data, ML and analytics by industry, plus labs and researchers. OPML for your RSS reader.
 
 ## Recently added on effectsize
 
